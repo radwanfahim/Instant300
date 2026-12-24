@@ -12,7 +12,7 @@ export default function BgRemover() {
   const [mask, setMask] = createSignal<Float32Array | null>(null);
   const [isProcessing, setIsProcessing] = createSignal(false);
   const [progress, setProgress] = createSignal(0);
-  const [cleanup, setCleanup] = createSignal(20);
+  const [cleanup] = createSignal(20);
   const [error, setError] = createSignal("");
   let canvas: HTMLCanvasElement | undefined;
   let fileName = "image";
@@ -162,17 +162,6 @@ export default function BgRemover() {
         </div>
 
         <Show when={mask()}>
-          <label class="block text-sm text-slate-600">
-            Edge cleanup
-            <input
-              type="range"
-              min="0"
-              max="100"
-              value={cleanup()}
-              onInput={(e) => setCleanup(Number(e.currentTarget.value))}
-              class="w-full accent-emerald-600"
-            />
-          </label>
           <ActionButton
             onClick={download}
             variant="emerald"
