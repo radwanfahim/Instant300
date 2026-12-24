@@ -1,28 +1,39 @@
-## Usage
+# PortalFit 📸✍️
 
-```bash
-$ npm install # or pnpm install or yarn install
-```
+A blazing-fast, 100% client-side Photo & Signature Resizer built specifically for government and private job applicants.
 
-### Learn more on the [Solid Website](https://solidjs.com) and come chat with us on our [Discord](https://discord.com/invite/solidjs)
+Tired of getting "Invalid File Size" or "Invalid Dimensions" errors on strict job portals (like Teletalk)? This tool ensures your images perfectly match the required specifications (e.g., 300×300px, max 100KB) before you apply.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- 🔒 **100% Private & Secure**: All image processing happens locally in your browser. Your photos and signatures are **never** uploaded to any server.
+- ⚡ **Blazing Fast**: Built with SolidJS for instant, lag-free performance.
+- 🎯 **Job Portal Presets**: One-click setup for common requirements (Passport Photo: 300×300px / 100KB, Signature: 300×80px / 60KB).
+- ✂️ **Smart Cropping**: Choose between automatic background trimming or precise manual drag-to-crop.
+- 📉 **Strict Size Compression**: Intelligently reduces file size to meet exact KB limits without destroying image quality.
+- 📱 **Fully Responsive**: Works perfectly on desktop and mobile devices.
 
-### `npm run dev`
+## 🛠️ Tech Stack
 
-Runs the app in the development mode.<br>
-Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
+- **Framework**: [SolidJS](https://solidjs.com/) (with TypeScript)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide Solid](https://lucide.dev/)
+- **Image Processing**: Native HTML5 Canvas API (No heavy external libraries)
 
-### `npm run build`
+## 🚀 Getting Started
 
-Builds the app for production to the `dist` folder.<br>
-It correctly bundles Solid in production mode and optimizes the build for the best performance.
+Follow these steps to run the project locally on your machine.
 
-The build is minified and the filenames include the hashes.<br>
-Your app is ready to be deployed!
+### Prerequisites
 
-## Deployment
+- Node.js (v18 or higher)
+- npm, pnpm, or yarn
 
-Learn more about deploying your application with the [documentations](https://vite.dev/guide/static-deploy.html)
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/portalfit.git
+   cd portalfit
+   ```
