@@ -65,12 +65,18 @@ export default function Footer() {
             <h4 class="font-bold text-slate-800 mb-4">Support</h4>
             <ul class="space-y-2 text-sm text-slate-600">
               <li>
-                <a href="#" class="hover:text-emerald-600 transition-colors">
+                <a
+                  href="/privacy"
+                  class="hover:text-emerald-600 transition-colors"
+                >
                   Privacy Policy
                 </a>
               </li>
               <li>
-                <a href="#" class="hover:text-emerald-600 transition-colors">
+                <a
+                  href="/privacy"
+                  class="hover:text-emerald-600 transition-colors"
+                >
                   Terms of Service
                 </a>
               </li>
