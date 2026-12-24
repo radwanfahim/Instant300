@@ -1,5 +1,5 @@
 {
-  "name": "circularfit",
+  "name": "Instant300",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "@lucide/solid": "^1.96.0",
     "@solidjs/web": "^2.0.5",
     "@tailwindcss/vite": "^4.3.5",

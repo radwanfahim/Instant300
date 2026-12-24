@@ -1,8 +1,8 @@
-# CircularFit 📸✍️
+# Instant300 📸✍️
 
 A blazing-fast, 100% client-side Photo & Signature Resizer built specifically for government, bank, and private job applicants.
 
-Tired of getting "Invalid File Size" or "Invalid Dimensions" errors on strict job portals (like Teletalk)? **CircularFit** ensures your images perfectly match the exact specifications mentioned in the job circular (e.g., 300×300px, max 100KB) before you apply.
+Tired of getting "Invalid File Size" or "Invalid Dimensions" errors on strict job portals (like Teletalk)? **Instant300** ensures your images perfectly match the exact specifications mentioned in the job circular (e.g., 300×300px, max 100KB) before you apply.
 
 ## ✨ Features
 
@@ -34,6 +34,6 @@ Follow these steps to run the project locally on your machine.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/circularfit.git
-   cd circularfit
+   git clone https://github.com/your-username/Instant300.git
+   cd Instant300
    ```
