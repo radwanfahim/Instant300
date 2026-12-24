@@ -74,7 +74,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="/privacy"
+                  href="/terms"
                   class="hover:text-emerald-600 transition-colors"
                 >
                   Terms of Service
