@@ -7,7 +7,7 @@ export default function Footer() {
   const PORTFOLIO_URL = "https://radwan-fahim.netlify.app/";
 
   return (
-    <footer class="bg-white border-t border-slate-200 mt-20">
+    <footer class="bg-white border-t border-slate-200 mt-20 ibm-plex-sans">
       <div class="max-w-4xl mx-auto px-4 py-12">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div class="space-y-4">

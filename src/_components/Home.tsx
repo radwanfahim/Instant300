@@ -2,7 +2,7 @@ import { Image, Eraser } from "@lucide/solid";
 
 export default function Home() {
   return (
-    <div class="py-12 px-4">
+    <div class="py-12 px-4 ibm-plex-sans">
       <div class="max-w-4xl mx-auto space-y-12">
         <header class="text-center space-y-4 py-8">
           <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">
