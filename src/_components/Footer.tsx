@@ -1,10 +1,11 @@
 import { ShieldCheck, Code2, ExternalLink } from "@lucide/solid";
 
+const PORTFOLIO_NAME = "Radwan Fahim";
+const PORTFOLIO_URL = "https://radwan-fahim.netlify.app/";
+const GITHUB_URL = "https://github.com/radwanfahim/Instant300";
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
-
-  const PORTFOLIO_NAME = "Radwan Fahim";
-  const PORTFOLIO_URL = "https://radwan-fahim.netlify.app/";
 
   return (
     <footer class="bg-white border-t border-slate-200 mt-20 ibm-plex-sans">
@@ -37,24 +38,25 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="/resizer"
+                  href="/resizer#photo"
                   class="hover:text-emerald-600 transition-colors"
                 >
                   Photo Resizer
                 </a>
               </li>
-
               <li>
                 <a
-                  href="/resizer"
+                  href="/resizer#signature"
                   class="hover:text-emerald-600 transition-colors"
                 >
                   Signature Resizer
                 </a>
               </li>
-
               <li>
-                <a href="#" class="hover:text-emerald-600 transition-colors">
+                <a
+                  href="/resizer"
+                  class="hover:text-emerald-600 transition-colors"
+                >
                   Image Compressor
                 </a>
               </li>
@@ -86,22 +88,23 @@ export default function Footer() {
 
         <div class="pt-8 border-t border-slate-100 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
           <p>&copy; {currentYear} Instant300. All rights reserved.</p>
-          <div class="flex items-center gap-4">
+          <div class="flex flex-wrap items-center justify-center gap-4">
             <a
               href={PORTFOLIO_URL}
               target="_blank"
               rel="noopener noreferrer"
-              class="hover:text-emerald-600 transition-colors flex items-center gap-1 font-medium"
+              class="group hover:text-emerald-600 transition-colors flex items-center gap-1 font-medium"
             >
               Created by{" "}
-              <span class="text-red-500 hover:text-emerald-600">
+              <span class="text-slate-600 group-hover:text-emerald-600 transition-colors">
                 {PORTFOLIO_NAME}
-              </span>{" "}
+              </span>
               <ExternalLink class="w-3 h-3" />
             </a>
             <a
+              href={GITHUB_URL}
               target="_blank"
-              href="https://github.com/radwanfahim/Instant300"
+              rel="noopener noreferrer"
               class="hover:text-slate-600 transition-colors flex items-center gap-1"
             >
               <Code2 class="w-4 h-4" /> GitHub
